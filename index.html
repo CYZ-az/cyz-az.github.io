@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="icon" href="data:," />
+    <meta name="description" content="一个可以浏览设计作品、探索像素宇宙和体验创意实验的个人作品空间。" />
+    <meta name="author" content="雨序眠" />
+    <meta name="theme-color" content="#14162a" />
+    <title>雨序眠 · 作品空间</title>
+    <script type="module" crossorigin src="/assets/index-gVQwklwK.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-JkgNAZWP.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">跳至主要内容</a>
+    <header class="site-header" id="site-navigation"></header>
+    <div id="page-shell" class="page-shell">
+      <main id="main-content" tabindex="-1"></main>
+      <section id="world-host" class="world-host" aria-label="起航空间站探索场景" hidden>
+        <div id="station-view" class="station-view" role="group" aria-label="空间站视野" hidden>
+          <span aria-hidden="true">视野</span>
+          <button type="button" class="station-button" data-station-view="panorama" aria-pressed="true" aria-controls="world-canvas">全景</button>
+          <button type="button" class="station-button" data-station-view="follow" aria-pressed="false" aria-controls="world-canvas">跟随 1.5×</button>
+        </div>
+        <div id="world-canvas" tabindex="0" role="group" aria-label="空间站地图" aria-describedby="station-instructions station-status"></div>
+        <div class="station-controls">
+          <div class="station-readout"><p id="station-status" role="status">正在加载空间站…</p>
+            <p id="station-instructions"><kbd>WASD</kbd> / <kbd>方向键</kbd> 移动 · <kbd>E</kbd> / <kbd>Enter</kbd> 交互</p>
+            <p class="station-paused" aria-hidden="true">操作已暂停</p></div>
+          <button type="button" class="station-button" id="station-stop">停止移动</button>
+        </div>
+      </section>
+    </div>
+    <footer class="site-footer"><span>© 雨序眠</span><span>个人互动作品空间</span></footer>
+    <div id="gallery-outlet"></div>
+    <dialog id="station-terminal" aria-labelledby="station-terminal-title" aria-describedby="station-terminal-message station-terminal-note"></dialog>
+    <p id="route-announcer" class="sr-only" role="status" aria-live="polite"></p>
+    <noscript>请启用 JavaScript 以浏览雨序眠的作品空间。</noscript>
+  </body>
+</html>
