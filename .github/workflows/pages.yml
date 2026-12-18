@@ -29,7 +29,7 @@ jobs:
         run: |
           site="$RUNNER_TEMP/pages-site"
           mkdir -p "$site"
-          cp -R -- index.html .nojekyll assets work-media "$site/"
+          cp -R -- index.html .nojekyll assets work-media varro "$site/"
       - uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/pages-site
